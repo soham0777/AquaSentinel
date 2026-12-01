@@ -26,3 +26,5 @@ Headline results (seed 2026):
 **Honest limits:** most misses are plumes above the rule for about 20 minutes, which is shorter than two readings. A build-up spread over 24 hours is caught only 8 % of the time, because the learned normal drifts with it. All parameters are stated assumptions; this is a model, not field data.
 
 Demo film: `docs/media/river-twin-physical-ai-demo.mp4`. It was made for the TIH IIT Bombay Physical AI Hackathon (E-Summit 2026), Track 4.
+
+Submission PDF (deck, links and concept note): `AquaSentinel_TIH_PhysicalAI_Track4_Solution.pdf` · film on YouTube: https://youtu.be/1POD4p8LDLs
