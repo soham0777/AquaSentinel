@@ -82,6 +82,16 @@ The 1:5 LIVE model on our table carries the real, full-size sensors in a dish of
 
 It learns the dish for 20 seconds first, and needs two unusual readings out of three before it calls anything.
 
+<p align="center"><img src="docs/assets/decision-replay.gif" width="760" alt="Four minutes of booth scenes replayed through the float's software: dissolved solids and pH traces, a beacon that turns green, red or orange, and the class it names"></p>
+
+<sub>Every booth scene replayed through the unchanged Pi pipeline (simulator → `sensors.py` → `brain.py`) on a fast clock by [`tools/replay_gif.py`](07_RASPBERRY_PI_SOFTWARE/aquasentinel/tools/replay_gif.py). The water is simulated; every decision is the software's own. `python tools/replay_gif.py --check` asserts that each scene is named correctly.</sub>
+
+What the replay shows:
+
+- **Each event is named one or two readings after it starts.** That is the 2-of-3 rule at work: a single odd reading never raises an alarm.
+- **Alarms stay on for a few seconds after the water clears.** The float waits for four normal readings in a row before it goes back to green, so a flickering sensor cannot switch the alarm off and on.
+- **A pulled probe takes about 11 seconds to report.** A missing temperature reading is first bridged with the last good value for 10 seconds, so a single dropout does not cause a SENSOR FAULT; only a probe that stays silent does.
+
 <p align="center"><img src="docs/assets/img/dashboard-industrial.jpg" width="760" alt="The dashboard after a spoon of salt"><br><sub>The Raspberry Pi's dashboard after a spoon of salt, captured from the simulator built into our software.</sub></p>
 
 ## The board we milled
