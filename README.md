@@ -29,6 +29,14 @@ On **20 November 2026**, at the India Finale of the 16th **AAKRUTI Innovation Co
 
 Jury: Lalit Kumar Das, Sudhir Patil, Aditi Singh, Ravikiran Pothukuchi and Suchit Jain.
 
+### At our booth
+
+<p align="center">
+<img src="docs/media/real/finale_booth_live_model.jpg" width="49%" alt="The 1:5 live AquaSentinel model on the exhibition table at the India Finale: printed float, sensor cage, beacon, sample bottles, and the live dashboard on a monitor">
+<img src="docs/media/real/finale_booth_team.jpg" width="49%" alt="Team Sanjivani Hero's Journey standing at the AquaSentinel booth beside the live model">
+<br><sub>The 1:5 live model on the exhibition table at the India Finale, and the team at the booth. Our own photos.</sub>
+</p>
+
 ---
 
 ## The problem, in four numbers
@@ -139,6 +147,11 @@ timeline
     13 Nov : All seven sensors answer through the board
     19–20 Nov : India Geo Finale, DS Campus, Pune : Encouragement Award
 ```
+
+<p align="center">
+<img src="docs/media/real/printed_parts_1to5_model.jpg" width="70%" alt="White 3D-printed parts of the 1:5 live model laid out on a table: base plates, sensor holders, rings, brackets and the two float tubes">
+<br><sub>1 Nov: the printed parts of the 1:5 live model, before assembly.</sub>
+</p>
 
 ## What it costs
 
