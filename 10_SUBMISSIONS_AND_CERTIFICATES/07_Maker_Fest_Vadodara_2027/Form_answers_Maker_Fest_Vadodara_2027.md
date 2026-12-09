@@ -8,7 +8,7 @@ Form: https://forms.gle/XoNeMJjQhFTZPWMS9 · Event 9–10 Jan 2027, MSU Baroda �
 - **Project name (goes on the banner):** AquaSentinel – A River That Raises Its Own Alarm
 - **Hands-on activity:** Yes
 - **Current status:** Under Progress
-- **Video link:** https://soham0777.github.io/AquaSentinel/media/pitch-video.mp4
+- **Video link:** https://soham0777.github.io/AquaSentinel/media/aquasentinel-pitch-film.mp4
 - **Project website:** https://soham0777.github.io/AquaSentinel/
 
 **Project description**
