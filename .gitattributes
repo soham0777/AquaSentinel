@@ -15,3 +15,7 @@
 docs/viewer.html linguist-generated
 # shell scripts run on the Raspberry Pi: always Unix line endings
 *.sh text eol=lf
+# G-code toolpaths (.nc) are not nesC; keep them out of the language bar
+*.nc linguist-detectable=false
+# booth print sources are documents, not code
+03_BOOTH_PRINTS/** linguist-documentation
