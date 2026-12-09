@@ -187,8 +187,10 @@ New here? Start with [`00_START_HERE.md`](00_START_HERE.md).
 |---|---|
 | **Soham Prabhakar Kadu** | Team leader and project lead · Third Year, AI & ML |
 | **Bhakti Ajay Kadam** | Electronics lead, finale presenter · Third Year, Computer Science & Engineering |
+| **Prasad Satish Ugale** | System design · Direct Second Year, Mechanical Engineering |
+| **Tanmay Nilesh Pendbhaje** | Software lead · First Year, Mechanical Engineering |
 
-**Team Sanjivani Hero's Journey** also included Prasad Satish Ugale (Direct Second Year, Mechanical Engineering) and Tanmay Nilesh Pendbhaje (First Year, Mechanical Engineering), with Dr. Kiran Wakchaure as mentor.
+Mentor: **Dr. Kiran Wakchaure**, Director Projects. Inventors named in the invention disclosure: Soham Prabhakar Kadu and Bhakti Ajay Kadam.
 
 AG26-1500$41 · Sanjivani University, Kopargaon · AAKRUTI Innovation Competition 2026 by Dassault Systèmes
 
